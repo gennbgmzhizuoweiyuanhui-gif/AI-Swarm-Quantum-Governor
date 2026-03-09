@@ -42,7 +42,7 @@ def solve_quantum(Q):
 ROLES = ["🔍 検知 (Scanner)", "🧠 解析 (Analyzer)", "🛡️ 遮断 (Mitigator)", "🪤 囮 (Decoy)"]
 ROLE_COLORS = {"🔍 検知 (Scanner)": '#1f77b4', "🧠 解析 (Analyzer)": '#ff7f0e', "🛡️ 遮断 (Mitigator)": '#d62728', "🪤 囮 (Decoy)": '#2ca02c'}
 
-if st.button("🚀 攻撃発生 ＆ AI自己増殖プロセスを開始"):
+if st.button("攻撃発生 ＆ AI自己増殖プロセスを開始"):
     
     # 画面の枠組み（プレースホルダー）を準備
     log_spot = st.empty()
